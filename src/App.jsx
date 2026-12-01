@@ -97,7 +97,7 @@ export default function App() {
       <nav id="navigation" className={menu ? 'nav open' : 'nav'} aria-label="Main navigation">{sections.map(([id, label], i) =>
         <a key={id} href={`#${id}`} aria-current={active === id ? 'location' : undefined} onClick={() => setMenu(false)}><span>0{i + 1}</span>{label}</a>)}
       </nav>
-      <External href={links.site} className="resume-link">youxai.app <FiArrowUpRight/></External>
+      <External href="./resume/Kuldeep-Singh-2026-12.pdf" className="resume-link" aria-label="Resume, PDF, opens in a new tab">Resume <FiArrowUpRight/></External>
       <button className="menu-button" aria-label={menu ? 'Close menu' : 'Open menu'} aria-expanded={menu} aria-controls="navigation" onClick={() => setMenu(!menu)}>{menu ? <FiX/> : <FiMenu/>}</button>
     </header>
     <main id="main">

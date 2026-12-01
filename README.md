@@ -37,4 +37,4 @@ The orbital scene uses Canvas 2D, so it needs no WebGL context. It respects redu
 
 ## Resume
 
-`public/resume/Kuldeep-Singh-2026.pdf` is no longer linked from the page. It is the September 2026 version and predates the current work, so it needs a refresh before it goes back on the site.
+The header Resume button opens `public/resume/Kuldeep-Singh-2026-12.pdf`, the December 2026 one-page version. A copy sits in `resume/` for the repo root. The September file, `Kuldeep-Singh-2026.pdf`, stays in both folders but is not linked from the page.
