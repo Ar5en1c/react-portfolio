@@ -3,12 +3,13 @@
 
 export const links = {
   site: 'https://youxai.app',
-  store: 'https://chromewebstore.google.com/detail/job-application-tracker/mggpimiojdmbijnlfeibpokbjnbcblnl',
+  store: 'https://chromewebstore.google.com/detail/youxai-apply-agent/mggpimiojdmbijnlfeibpokbjnbcblnl',
   github: 'https://github.com/Ar5en1c',
   x: 'https://x.com/kuldeep_youxai',
   linkedin: 'https://www.linkedin.com/in/kuldeep-5ingh/',
   youtube: 'https://www.youtube.com/@AIReceiptsShow',
   huggingface: 'https://huggingface.co/Ar5en1c',
+  instagram: 'https://www.instagram.com/youxai.app/',
   notes: 'https://ar5en1c.hashnode.dev',
   email: 'mailto:kponia05@gmail.com'
 };
@@ -32,7 +33,7 @@ export const youxai = {
   tags: ['LiteRT-LM', 'Chrome MV3', 'React'],
   links: [
     { label: 'youxai.app', href: 'https://youxai.app', primary: true },
-    { label: 'Chrome Web Store', href: 'https://chromewebstore.google.com/detail/job-application-tracker/mggpimiojdmbijnlfeibpokbjnbcblnl' }
+    { label: 'Chrome Web Store', href: 'https://chromewebstore.google.com/detail/youxai-apply-agent/mggpimiojdmbijnlfeibpokbjnbcblnl' }
   ]
 };
 
@@ -180,9 +181,10 @@ export const workbench = [
 ];
 
 export const experience = [
+  { company: 'Walmart', role: 'iOS Engineer, remote', date: 'NOV 2026 TO PRESENT', points: ['Back on the flagship US shopping app, which has 100M+ downloads, as an iOS engineer.', 'I first worked on this app from May 2024 to Aug 2025, listed below, and rejoined in November 2026.'] },
   { company: 'YouxAI', role: 'Founder and lead engineer', date: 'AUG 2025 TO PRESENT', points: ['Built the Chrome extension and web workspace behind youxai.app: application tracking, form fill and fit scoring.', 'Runs Gemma 4 E2B in the browser through LiteRT-LM, so profile data stays on the device for those tasks.', 'Wrote the open-source tooling around it: a WebGPU engine, a GPU driver fix and the MCP servers listed above.'] },
   { company: 'Cyan Technologies', role: 'iOS Developer', date: 'NOV 2025 TO JUL 2026', points: ['Led a 45K-line UIKit-to-SwiftUI migration, finishing three weeks ahead of schedule.', 'Cut app launch time by 55% through lazy loading and memory optimization, measured in Instruments.', 'Automated about 80% of regression testing with XCTest.'] },
-  { company: 'Walmart', role: 'iOS Developer III, via Apolis and Geo Tech', date: 'MAY 2024 TO AUG 2025', points: ['Shipped navigation, performance and analytics work on the flagship US shopping app, with 100M+ downloads.', 'Cut the post-transactions team’s three owned modules by about 50% in an app-size initiative.', 'Built the guest check-in flow end to end, including its GraphQL API and deep-link navigation.', 'Reduced main-thread blocking by 40% on profiled flows with Swift Concurrency, and redesigned nested routing with the Coordinator Pattern.'] },
+  { company: 'Walmart', role: 'iOS Developer III, via Apolis and Geo Tech (first engagement)', date: 'MAY 2024 TO AUG 2025', points: ['Shipped navigation, performance and analytics work on the flagship US shopping app, with 100M+ downloads.', 'Cut the post-transactions team’s three owned modules by about 50% in an app-size initiative.', 'Built the guest check-in flow end to end, including its GraphQL API and deep-link navigation.', 'Reduced main-thread blocking by 40% on profiled flows with Swift Concurrency, and redesigned nested routing with the Coordinator Pattern.'] },
   { company: 'EITACIES', role: 'Software Developer', date: 'JUN 2023 TO APR 2024', points: ['Architected healthcare mobile features with Swift, UIKit, MVVM, Core Data, APNs and Keychain.', 'Moved callback-based REST networking to structured concurrency with retry logic for unreliable hospital networks.', 'Led SwiftLint and code-review practices adopted across the mobile team.'] },
   { company: 'University of Illinois Chicago', role: 'Full Stack Developer and Graduate Assistant', date: 'AUG 2022 TO MAY 2023', points: ['Built Django and React dashboards with two-factor authentication, role-based access and SQL workflows.', 'Automated administrative processes to cut department staff processing time.'] },
   { company: 'Humourbaba', role: 'Software Developer', date: 'DEC 2019 TO JAN 2021', points: ['Re-architected the core platform on Node.js and MongoDB for 500+ daily transactions.', 'Implemented JWT-based stateless authentication.'] }
@@ -201,5 +203,6 @@ export const contacts = [
   ['X', '@kuldeep_youxai', 'https://x.com/kuldeep_youxai'],
   ['LinkedIn', 'kuldeep-5ingh', 'https://www.linkedin.com/in/kuldeep-5ingh/'],
   ['YouTube', '@AIReceiptsShow', 'https://www.youtube.com/@AIReceiptsShow'],
+  ['Instagram', '@youxai.app', 'https://www.instagram.com/youxai.app/'],
   ['Hugging Face', 'Ar5en1c', 'https://huggingface.co/Ar5en1c']
 ];

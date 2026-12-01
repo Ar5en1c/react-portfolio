@@ -103,9 +103,9 @@ export default function App() {
     <main id="main">
       <section className="hero wrap" id="home">
         <div className="hero-copy">
-          <p className="eyebrow"><span className="status-dot"/>FOUNDER OF YOUXAI. LOCAL AND BROWSER AI SYSTEMS.</p>
+          <p className="eyebrow"><span className="status-dot"/>FOUNDER, YOUXAI. IOS ENGINEER, WALMART. LOCAL AND BROWSER AI.</p>
           <h1>AI that runs<br/>on your machine.<br/><em>With receipts.</em></h1>
-          <p className="hero-description">I’m Kuldeep Singh. I write WebGPU inference engines, chase GPU driver bugs and ship MCP tools, then publish the measurements, including the runs that went badly.</p>
+          <p className="hero-description">I’m Kuldeep Singh, a systems engineer and the founder of YouxAI. I write WebGPU inference engines, trace GPU driver bugs to their root cause and ship MCP tools, then publish the measurements, including the runs that went badly.</p>
           <div className="hero-actions">
             <a className="button" href="#work">See the work <FiArrowDown/></a>
             <External className="text-link" href={links.youtube}>Watch AI Receipts <FiArrowUpRight/></External>
@@ -193,8 +193,8 @@ export default function App() {
         <div>
           <p className="eyebrow">04 / BACKGROUND</p>
           <h2>Started in mobile.<br/><em>Ended up in GPUs.</em></h2>
-          <p className="about-lead">I’m a software engineer, based in Chicago.</p>
-          <p>I was an iOS developer at Walmart, on the US shopping app, which has more than 100 million downloads. YouxAI needed private, on-device AI, so I started writing my own WebGPU engine. The engine led me into GPU driver bugs, benchmarking and agent tooling.</p>
+          <p className="about-lead">I’m a systems engineer in Chicago and the founder of YouxAI.</p>
+          <p>At Walmart I’m an iOS engineer on the US shopping app, which has more than 100 million downloads. I first worked on it from May 2024 to Aug 2025 and rejoined in November 2026. YouxAI needed private, on-device AI, so I started writing my own WebGPU engine. The engine led me into GPU driver bugs, benchmarking and agent tooling.</p>
           <p>I write up what I learn, including the bugs, benchmarks and tradeoffs.</p>
           <External className="text-link" href={links.notes}>Read my engineering notes <FiArrowUpRight/></External>
           <div className="education">
@@ -217,7 +217,7 @@ export default function App() {
         <div className="section-top"><p className="eyebrow">05 / EXPERIENCE</p><span className="small-note">FROM ENTERPRISE SCALE TO FOUNDER</span></div>
         <div className="section-intro">
           <h2 id="experience-h">Where I’ve<br/><em>shipped.</em></h2>
-          <p>Founder work first, then the native mobile years before it.</p>
+          <p>Current roles first, then the native mobile years before them.</p>
         </div>
         <div className="experience-list">{experience.map((job, i) => <details key={job.company} className="job" open={i === 0 ? true : undefined}>
           <summary>
