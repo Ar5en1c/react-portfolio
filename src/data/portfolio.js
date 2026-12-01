@@ -118,7 +118,7 @@ export const tooling = [
   },
   {
     name: 'youxai-mcp',
-    summary: 'A hosted remote MCP server: fresh roles from employers’ own careers sites, FY2025 USCIS filing records for 20 employers, and OAuth tools for your YouxAI tracker.',
+    summary: 'A hosted remote MCP server: fresh roles from employers’ own careers sites, public employer filing records for 20 employers, and OAuth tools for your YouxAI tracker.',
     receipt: '3 free',
     receiptText: 'tools that work without signing in. Five account tools use OAuth 2.1 with PKCE.',
     meta: 'MIT / hosted, Streamable HTTP',

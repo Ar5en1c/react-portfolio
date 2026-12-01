@@ -17,7 +17,7 @@ export default function ProjectVisual({ id }) {
     <div className="compute-heading"><span>GEMMA 4</span><span>E2B / WEBGPU</span></div>
     <div className="layer-stack">{Array.from({ length: 12 }, (_, i) => <i key={i} style={{ '--i': i }}><span>{String(i + 1).padStart(2, '0')}</span></i>)}</div>
     <div className="compute-bottom"><span>35 LAYERS<br/><b>15 PRODUCE KV CACHE</b></span><span className="compute-arrow">↗</span></div>
-    <span className="diagram-note">HAND-WRITTEN WGSL / CLEAN-ROOM / ALPHA</span>
+    <span className="diagram-note">WGSL / TYPESCRIPT / ALPHA</span>
   </div>;
   if (id === 'subgroup') return <div className="debug-diagram">
     <span className="diagram-kicker">KERNEL COMPARISON / 59 PAIRS</span>
