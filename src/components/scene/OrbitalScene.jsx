@@ -106,10 +106,10 @@ export default function OrbitalScene() {
     return () => {cancelAnimationFrame(frame); resize.disconnect(); intersection.disconnect(); canvas.removeEventListener('pointermove', move); motion.removeEventListener('change', syncAnimation);};
   }, [mode, paused]);
   return <div className={`scene scene-${mode}`}>
-    <div className="scene-top"><span><i/> SYSTEMS IN ORBIT</span><span>FIG. 001</span></div>
+    <div className="scene-top"><span><i/> RUNS ON YOUR HARDWARE</span><span>FIG. 001</span></div>
     <canvas ref={canvasRef} aria-hidden="true"/>
     <div className="scene-coordinate" aria-hidden="true">41°52′41″N<br/>87°37′47″W</div>
-    <div className="scene-caption"><span>{mode === 'orbit' ? 'Many layers. One experience.' : 'Intelligence. Interconnected.'}</span><span>AN EXPLORATION IN PARTICLES</span></div>
+    <div className="scene-caption"><span>{mode === 'orbit' ? 'Many layers. One machine.' : 'Local models. Local data.'}</span><span>AN EXPLORATION IN PARTICLES</span></div>
     <div className="scene-controls" role="group" aria-label="Interactive artwork controls">
       <button aria-pressed={mode === 'orbit'} onClick={() => setMode('orbit')}>Orbit</button>
       <button aria-pressed={mode === 'network'} onClick={() => setMode('network')}>Neural</button>

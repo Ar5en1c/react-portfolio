@@ -1,6 +1,6 @@
-# Kuldeep Singh — Portfolio
+# Kuldeep Singh, Portfolio
 
-An interactive, space-inspired portfolio for iOS engineering and on-device AI, refreshed with September 2026 resume content. Built with React, CSS, Canvas 2D, and the existing react-icons package.
+An interactive portfolio for local and browser AI systems work: YouxAI, WebGPU engines, GPU driver debugging, MCP tooling and the AI Receipts YouTube channel. Built with React, CSS and a Canvas 2D particle scene. No remote fonts, scripts or trackers.
 
 ## Development
 
@@ -15,22 +15,26 @@ npm start
 npm run build
 ```
 
-The production output is in `build/`. Relative asset paths support hosting at the root or a subdirectory.
+The output is in `build/`. Relative asset paths support hosting at the root or in a subdirectory.
 
-The live site at https://ar5en1c.github.io/react-portfolio/ currently uses GitHub Pages branch publishing from `latestVersion` at `/`. To publish, build the app, synchronize the contents of `build/` into the repository root (including `static/` and `resume/`), then commit and push `latestVersion`. Keep the source files alongside the generated output.
+## How it deploys
 
-The older `npm run deploy` command targets `gh-pages`, and the checked-in Actions workflow targets `main`; neither is the active Pages publishing source.
+The live site at https://ar5en1c.github.io/react-portfolio/ uses GitHub Pages branch publishing from `latestVersion` at `/`. To publish, build the app, sync the contents of `build/` into the repository root (`index.html`, `asset-manifest.json`, `static/` and `resume/`, deleting stale hashed files in `static/`), then commit and push `latestVersion`. Keep the source files next to the generated output.
+
+The older `npm run deploy` command targets `gh-pages`, and the checked-in Actions workflow targets `main` and uploads `build/`. Neither is the active Pages source.
 
 ## Editing content
 
-- `src/data/portfolio.js`: six selected projects, benchmark caveats, and work experience.
-- `src/App.jsx`: page sections, biography, education, navigation, and social links.
-- `src/index.css`: responsive layout, design tokens, and reduced-motion support.
-- `src/components/scene/OrbitalScene.jsx`: pointer-responsive particle globe, Orbit/Neural modes, and pause/play controls.
-- `src/components/scene/ProjectVisual.jsx`: bespoke project architecture illustrations.
-- `public/resume/Kuldeep-Singh-2026.pdf`: downloadable resume.
-- `public/index.html`: page title, description, and social metadata.
+- `src/data/portfolio.js`: receipts, flagship projects, MCP tooling, explainers, workbench, experience, education and contact links. Every number is copied from a public README or live page, with its limits beside it.
+- `src/App.jsx`: page sections, hero copy and navigation.
+- `src/index.css`: layout, design tokens, responsive rules and reduced-motion support.
+- `src/components/scene/OrbitalScene.jsx`: pointer-responsive particle globe with Orbit and Neural modes and a pause control.
+- `src/components/scene/ProjectVisual.jsx`: original project diagrams, not product screenshots.
+- `src/assets/explainers/`: card images for the interactive explainers.
+- `public/index.html`: title, description, canonical URL and structured data.
 
-The orbital illustration uses Canvas 2D, so it does not require WebGL or GPU context creation. It respects reduced-motion settings, skips drawing offscreen or in hidden tabs, and releases its animation and observers on unmount. No remote fonts or new dependencies are required. Contact uses a direct email link; there is no backend or EmailJS configuration required by the new page. Earlier components remain in `src/components/` for reference and are not imported by the redesigned page.
+The orbital scene uses Canvas 2D, so it needs no WebGL context. It respects reduced-motion settings, skips drawing when offscreen or in a hidden tab, and cleans up its observers on unmount.
 
-Project metrics are sourced from the supplied September 2026 resume. Expand “Behind the build” for measurement scope and caveats. Project illustrations are original typographic/diagrammatic treatments, not product screenshots.
+## Resume
+
+`public/resume/Kuldeep-Singh-2026.pdf` is no longer linked from the page. It is the September 2026 version and predates the current work, so it needs a refresh before it goes back on the site.
