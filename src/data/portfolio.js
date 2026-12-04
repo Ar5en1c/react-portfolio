@@ -8,6 +8,7 @@ export const links = {
   x: 'https://x.com/kuldeep_youxai',
   linkedin: 'https://www.linkedin.com/in/kuldeep-5ingh/',
   youtube: 'https://www.youtube.com/@AIReceiptsShow',
+  receiptsHub: 'https://ar5en1c.github.io/ai-receipts/',
   huggingface: 'https://huggingface.co/Ar5en1c',
   instagram: 'https://www.instagram.com/youxai.app/',
   notes: 'https://ar5en1c.hashnode.dev',
@@ -181,7 +182,7 @@ export const workbench = [
 ];
 
 export const experience = [
-  { company: 'Walmart', role: 'iOS Engineer, remote', date: 'NOV 2026 TO PRESENT', points: ['Back on the flagship US shopping app, which has 100M+ downloads, as an iOS engineer.', 'I first worked on this app from May 2024 to Aug 2025, listed below, and rejoined in November 2026.'] },
+  { company: 'Walmart', role: 'Senior iOS Platform Engineer, via Insight Global (remote)', date: 'NOV 2026 TO PRESENT', points: ['Engineering authentication and identity platform flows on the flagship US shopping app (100M+ downloads), implementing invite-gated account creation and device-restricted sign-in eligibility.', 'Delivering SwiftUI/UIKit interface fixes and event analytics instrumentation across gated account-management and identity screens. First engagement ran May 2024 to Aug 2025, below.'] },
   { company: 'YouxAI', role: 'Founder and lead engineer', date: 'AUG 2025 TO PRESENT', points: ['Built the Chrome extension and web workspace behind youxai.app: application tracking, form fill and fit scoring.', 'Runs Gemma 4 E2B in the browser through LiteRT-LM, so profile data stays on the device for those tasks.', 'Wrote the open-source tooling around it: a WebGPU engine, a GPU driver fix and the MCP servers listed above.'] },
   { company: 'Cyan Technologies', role: 'iOS Developer', date: 'NOV 2025 TO JUL 2026', points: ['Led a 45K-line UIKit-to-SwiftUI migration, finishing three weeks ahead of schedule.', 'Cut app launch time by 55% through lazy loading and memory optimization, measured in Instruments.', 'Automated about 80% of regression testing with XCTest.'] },
   { company: 'Walmart', role: 'iOS Developer III, via Apolis and Geo Tech (first engagement)', date: 'MAY 2024 TO AUG 2025', points: ['Shipped navigation, performance and analytics work on the flagship US shopping app, with 100M+ downloads.', 'Cut the post-transactions team’s three owned modules by about 50% in an app-size initiative.', 'Built the guest check-in flow end to end, including its GraphQL API and deep-link navigation.', 'Reduced main-thread blocking by 40% on profiled flows with Swift Concurrency, and redesigned nested routing with the Coordinator Pattern.'] },
@@ -203,6 +204,7 @@ export const contacts = [
   ['X', '@kuldeep_youxai', 'https://x.com/kuldeep_youxai'],
   ['LinkedIn', 'kuldeep-5ingh', 'https://www.linkedin.com/in/kuldeep-5ingh/'],
   ['YouTube', '@AIReceiptsShow', 'https://www.youtube.com/@AIReceiptsShow'],
+  ['AI Receipts Hub', 'ar5en1c.github.io/ai-receipts', 'https://ar5en1c.github.io/ai-receipts/'],
   ['Instagram', '@youxai.app', 'https://www.instagram.com/youxai.app/'],
   ['Hugging Face', 'Ar5en1c', 'https://huggingface.co/Ar5en1c']
 ];

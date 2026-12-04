@@ -103,15 +103,16 @@ export default function App() {
     <main id="main">
       <section className="hero wrap" id="home">
         <div className="hero-copy">
-          <p className="eyebrow"><span className="status-dot"/>FOUNDER, YOUXAI. IOS ENGINEER, WALMART. LOCAL AND BROWSER AI.</p>
+          <p className="eyebrow"><span className="status-dot"/>SENIOR IOS PLATFORM, WALMART. FOUNDER, YOUXAI. LOCAL AND BROWSER AI.</p>
           <h1>AI that runs<br/>on your machine.<br/><em>With receipts.</em></h1>
           <p className="hero-description">I’m Kuldeep Singh, a systems engineer and the founder of YouxAI. I write WebGPU inference engines, trace GPU driver bugs to their root cause and ship MCP tools, then publish the measurements, including the runs that went badly.</p>
           <div className="hero-actions">
             <a className="button" href="#work">See the work <FiArrowDown/></a>
-            <External className="text-link" href={links.youtube}>Watch AI Receipts <FiArrowUpRight/></External>
+            <External className="text-link" href={links.receiptsHub}>AI Receipts Hub <FiArrowUpRight/></External>
           </div>
           <ul className="hero-links" aria-label="Find me elsewhere">
             <li><External href={links.github}>GitHub</External></li>
+            <li><External href={links.youtube}>YouTube</External></li>
             <li><External href={links.x}>X @kuldeep_youxai</External></li>
             <li><External href={links.linkedin}>LinkedIn</External></li>
             <li><External href={links.huggingface}>Hugging Face</External></li>
